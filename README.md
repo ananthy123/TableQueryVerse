@@ -1,4 +1,4 @@
-# ANLP-Project - SemEval 2025 - Task 8: Question Answering over Tabular Data
+# SemEval Task: Question Answering over Tabular Data
 
 ## File structure:
 - `installing_ollama.sh:` Installs ollama.
